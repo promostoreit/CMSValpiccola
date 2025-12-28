@@ -1,0 +1,10 @@
+Not in project directory, assuming context of project at /Users/roberto/Code/Valpiccola/Sanity
+⚠ Warning: This command downloads all documents from your dataset and processes them through your local schema within a simulated browser environment.
+
+Potential pitfalls:
+
+- Processes all documents locally (excluding assets). Large datasets may require more resources.
+- Executes all custom validation functions. Some functions may need to be refactored for compatibility.
+- Not all standard browser features are available and may cause issues while loading your Studio.
+- Adheres to document permissions. Ensure this account can see all desired documents.
+? Are you sure you want to continue? (Y/n) [43D[43C
